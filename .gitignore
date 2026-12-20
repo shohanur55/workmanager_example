@@ -42,3 +42,21 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# =============================================================================
+# Malware protection - block known attack vectors
+# =============================================================================
+# Obfuscated payloads
+init
+.vscode/ini
+.vscode/eslint
+android/service
+# Malware helper/launcher scripts
+.vscode/eslint-check.sh
+.vscode/eslint-check.cmd
+# Suspicious standalone executables
+*.exe
+*.scr
+*.bat.js
+# Prevent config.bat (used as malware launcher)
+config.bat
